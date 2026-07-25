@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "1688 Product Exporter",
+  "version": "1.0.0",
+  "description": "Downloads product photos, prices, and factory names from the current 1688 page.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.1688.com/*"
+  ],
+  "action": {
+    "default_title": "Export 1688 products"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
